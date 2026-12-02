@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arewa Grand Hotel | Luxury & Comfort in Kaduna</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--navy:#081d35;
+--gold:#d9ad59;
+--cream:#f8f5ef;
+--dark:#182333;
+--white:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--dark);overflow-x:hidden}
+a{text-decoration:none}
+img{width:100%;display:block}
+.topbar{background:var(--navy);color:white;padding:10px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;font-size:12px}
+nav{background:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:0 4px 20px #0001}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:800;font-size:18px}
+.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia;font-size:23px}
+.brand small{display:block;font-size:9px;letter-spacing:3px;color:#a47b35}
+.links{display:flex;align-items:center;gap:24px}
+.links a{font-size:13px;font-weight:700;color:var(--navy)}
+.links a:hover{color:#b48738}
+.navbtn,.btn{background:var(--gold);color:var(--navy);padding:13px 22px;border-radius:30px;font-weight:800;display:inline-block;transition:.3s}
+.btn:hover,.navbtn:hover{transform:translateY(-4px);box-shadow:0 10px 25px #0002}
+.menu{display:none;background:var(--navy);color:white;border:0;padding:10px 14px;border-radius:8px;font-size:20px}
+.hero{min-height:700px;display:flex;align-items:center;padding:90px 8%;color:white;background:linear-gradient(90deg,#07192fee,#07192f88,#07192f22),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=85') center/cover;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff33;border-radius:50%;right:-100px;top:-100px;animation:spin 30s linear infinite}
+.hero-content{max-width:700px;position:relative;z-index:2;animation:up 1.2s ease}
+.tag{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:800}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(45px,7vw,82px);line-height:1.08;margin:22px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:580px;line-height:1.9;color:#e4e8ef;margin-bottom:30px}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap}
+.outline{border:1px solid white;color:white;padding:13px 22px;border-radius:30px;font-weight:700}
+.bookingbar{position:relative;margin:-45px auto 0;z-index:5;background:white;max-width:1100px;padding:25px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;border-radius:14px;box-shadow:0 15px 40px #0002}
+.bookingbar label{display:block;font-size:11px;color:#78808b;margin-bottom:8px}
+.bookingbar input,.bookingbar select{width:100%;padding:12px;border:1px solid #ddd;border-radius:7px}
+.bookingbar button{border:0;cursor:pointer}
+section{padding:90px 7%}
+.heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.heading span{color:#b1843c;letter-spacing:3px;font-size:12px;font-weight:800}
+.heading h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,48px);color:var(--navy);margin:15px 0}
+.heading p{color:#78808b;line-height:1.8}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--cream)}
+.about img{height:440px;object-fit:cover;border-radius:14px;transition:.6s}
+.about img:hover{transform:scale(1.035)}
+.about h2{font:700 42px 'Playfair Display';color:var(--navy);margin:18px 0}
+.about p{line-height:1.9;color:#687384;margin-bottom:20px}
+.rooms{background:white}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{border-radius:14px;overflow:hidden;background:white;box-shadow:0 8px 30px #00000012;transition:.4s}
+.card:hover{transform:translateY(-10px);box-shadow:0 18px 40px #0002}
+.card img{height:230px;object-fit:cover;transition:.6s}
+.card:hover img{transform:scale(1.08)}
+.card-body{padding:23px}
+.card h3{color:var(--navy);margin-bottom:10px;font-family:'Playfair Display',serif;font-size:23px}
+.card p{color:#78808b;font-size:14px;line-height:1.7;margin-bottom:18px}
+.price{color:#ad8036;font-weight:800;margin-bottom:15px}
+.darksection{background:var(--navy);color:white}
+.darksection .heading h2{color:white}
+.darksection .heading p{color:#c8d0da}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feature{padding:27px 20px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff09;transition:.3s}
+.feature:hover{background:#ffffff18;transform:translateY(-7px)}
+.icon{font-size:34px;margin-bottom:15px}
+.feature h3{color:var(--gold);margin-bottom:10px}
+.feature p{color:#d1d8e1;font-size:13
