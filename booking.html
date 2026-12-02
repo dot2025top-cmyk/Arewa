@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Book a Stay | Arewa Grand Hotel</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:linear-gradient(120deg,#081d35,#173d63);padding:25px}
+.box{max-width:650px;margin:30px auto;background:white;padding:35px;border-radius:16px;box-shadow:0 15px 40px #0003}
+h1{font:35px Georgia;color:#081d35;text-align:center}
+p{text-align:center;color:#778397;line-height:1.7}
+label{display:block;margin:17px 0 7px;color:#263b53;font-weight:bold}
+input,select,textarea{width:100%;padding:14px;border:1px solid #d5dce5;border-radius:8px;font-size:15px}
+button{width:100%;padding:16px;background:#d9ad59;color:#081d35;border:0;border-radius:8px;font-size:16px;font-weight:bold;margin-top:22px;cursor:pointer}
+a{display:block;text-align:center;margin-top:20px;color:#173d63}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Reserve Your Stay</h1>
+<p>We look forward to welcoming you to Arewa Grand Hotel, Kaduna.</p>
+
+<form id="bookingForm">
+<label>Full Name</label>
+<input type="text" required placeholder="Your full name">
+
+<label>Email Address</label>
+<input type="email" required placeholder="Your email">
+
+<label>Phone Number</label>
+<input type="tel" required placeholder="Your phone number">
+
+<label>Check-in Date</label>
+<input type="date" required>
+
+<label>Check-out Date</label>
+<input type="date" required>
+
+<label>Room Type</label>
+<select required>
+<option value="">Select room</option>
+<option>Deluxe Room</option>
+<option>Executive Room</option>
+<option>Presidential Suite</option>
+<option>Family Room</option>
+<option>Business Suite</option>
+<option>Honeymoon Suite</option>
+</select>
+
+<label>Number of Guests</label>
+<select><option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more</option></select>
+
+<label>Special Requests</label>
+<textarea rows="4" placeholder="Tell us about any special requests"></textarea>
+
+<button type="submit">Submit Reservation Request</button>
+</form>
+<div id="message"></div>
+<a href="index.html">← Return to Homepage</a>
+</div>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("message").textContent="Thank you! This demonstration form is not yet connected to the hotel's reservation system.";
+document.getElementById("message").style.color="green";
+});
+</script>
+</body>
+</html>
