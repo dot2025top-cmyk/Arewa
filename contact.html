@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Arewa Grand Hotel</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f7f5ef;color:#26364b}
+header{background:#081d35;color:white;text-align:center;padding:60px 20px}
+header h1{font:42px Georgia;color:#d9ad59}
+nav{text-align:center;padding:18px;background:white}
+nav a{margin:12px;color:#081d35;text-decoration:none;font-weight:bold}
+main{max-width:900px;margin:45px auto;padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.panel{background:white;padding:25px;border-radius:13px;box-shadow:0 5px 20px #0001}
+h2{color:#081d35;margin-bottom:15px}
+p{color:#6e7a8b;line-height:1.8}
+label{display:block;margin:14px 0 7px;font-weight:bold}
+input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:7px}
+button{background:#d9ad59;border:0;padding:14px 22px;border-radius:7px;font-weight:bold;margin-top:15px}
+footer{text-align:center;background:#081d35;color:white;padding:25px}
+@media(max-width:650px){main{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h1>Contact Arewa Grand Hotel</h1><p>We are here to make your experience exceptional.</p></header>
+<nav><a href="index.html">Home</a><a href="rooms.html">Rooms</a><a href="dining.html">Dining</a><a href="facilities.html">Facilities</a><a href="booking.html">Book Now</a></nav>
+<main>
+<div class="panel">
+<h2>Get in Touch</h2>
+<p><strong>Location:</strong> Kaduna, Nigeria</p>
+<p><strong>Email:</strong> reservations@arewagrand.example</p>
+<p><strong>Telephone:</strong> To be provided by the hotel</p>
+<p><strong>Guest Support:</strong> Contact the hotel reception for assistance.</p>
+<h2>Our Services</h2>
+<p>Reservations, accommodation, dining, events, transportation and guest support.</p>
+</div>
+<div class="panel">
+<h2>Send an Enquiry</h2>
+<form onsubmit="event.preventDefault();alert('This demonstration form is not connected to the hotel email system yet.')">
+<label>Your Name</label><input required>
+<label>Email</label><input type="email" required>
+<label>Phone</label><input type="tel">
+<label>Message</label><textarea rows="5" required></textarea>
+<button type="submit">Send Enquiry</button>
+</form>
+</div>
+</main>
+<footer>© 2026 Arewa Grand Hotel, Kaduna</footer>
+</body>
+</html>
