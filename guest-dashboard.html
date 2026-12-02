@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guest Dashboard | Arewa Grand Hotel</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial;background:#f5f6f8;color:#26364b}
+header{background:#081d35;color:white;padding:25px}
+main{max-width:1000px;margin:35px auto;padding:20px}
+h1{font:35px Georgia;color:#081d35}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:25px}
+.card{background:white;padding:25px;border-radius:13px;box-shadow:0 4px 18px #0001}
+.card h2{color:#a47b35}
+.card p{color:#758195;line-height:1.7}
+a{display:inline-block;background:#d9ad59;color:#081d35;padding:12px 18px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:10px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><h2>AREWA GRAND HOTEL</h2><p>Guest Experience Portal</p></header>
+<main>
+<h1>Welcome to Your Guest Dashboard</h1>
+<p>Manage your stay and discover available hotel services.</p>
+<div class="grid">
+<div class="card"><h2>🛏️ My Reservations</h2><p>View your room reservations and booking details.</p><a href="booking.html">Make a Reservation</a></div>
+<div class="card"><h2>🍽️ Dining</h2><p>Explore restaurant and dining options.</p><a href="dining.html">Explore Dining</a></div>
+<div class="card"><h2>🛎️ Request Room Service</h2><p>Request assistance, housekeeping or guest services.</p><a href="contact.html">Contact Reception</a></div>
+<div class="card"><h2>🏊 Hotel Facilities</h2><p>Discover the facilities and services available to guests.</p><a href="facilities.html">Explore Facilities</a></div>
+<div class="card"><h2>⭐ Feedback</h2><p>Share your experience and suggestions with the hotel.</p><a href="contact.html">Send Feedback</a></div>
+<div class="card"><h2>☎️ Guest Support</h2><p>Contact the hotel for help with your stay.</p><a href="contact.html">Get Assistance</a></div>
+</div>
+<br><a href="index.html">Return to Homepage</a>
+</main>
+</body>
+</html>
