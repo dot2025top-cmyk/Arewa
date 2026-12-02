@@ -1,74 +1,1076 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arewa Grand Hotel | Luxury & Comfort in Kaduna</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Experience luxury, comfort and exceptional hospitality at Arewa Grand Hotel, Kaduna, Nigeria.">
+  <title>Arewa Grand Hotel | Luxury & Comfort in Kaduna</title>
 
-<style>
-:root{
---navy:#081d35;
---gold:#d9ad59;
---cream:#f8f5ef;
---dark:#182333;
---white:#fff;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;color:var(--dark);overflow-x:hidden}
-a{text-decoration:none}
-img{width:100%;display:block}
-.topbar{background:var(--navy);color:white;padding:10px 6%;display:flex;justify-content:space-between;flex-wrap:wrap;font-size:12px}
-nav{background:white;padding:17px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:0 4px 20px #0001}
-.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:800;font-size:18px}
-.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia;font-size:23px}
-.brand small{display:block;font-size:9px;letter-spacing:3px;color:#a47b35}
-.links{display:flex;align-items:center;gap:24px}
-.links a{font-size:13px;font-weight:700;color:var(--navy)}
-.links a:hover{color:#b48738}
-.navbtn,.btn{background:var(--gold);color:var(--navy);padding:13px 22px;border-radius:30px;font-weight:800;display:inline-block;transition:.3s}
-.btn:hover,.navbtn:hover{transform:translateY(-4px);box-shadow:0 10px 25px #0002}
-.menu{display:none;background:var(--navy);color:white;border:0;padding:10px 14px;border-radius:8px;font-size:20px}
-.hero{min-height:700px;display:flex;align-items:center;padding:90px 8%;color:white;background:linear-gradient(90deg,#07192fee,#07192f88,#07192f22),url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=85') center/cover;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff33;border-radius:50%;right:-100px;top:-100px;animation:spin 30s linear infinite}
-.hero-content{max-width:700px;position:relative;z-index:2;animation:up 1.2s ease}
-.tag{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:800}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(45px,7vw,82px);line-height:1.08;margin:22px 0}
-.hero h1 span{color:var(--gold)}
-.hero p{max-width:580px;line-height:1.9;color:#e4e8ef;margin-bottom:30px}
-.hero-buttons{display:flex;gap:15px;flex-wrap:wrap}
-.outline{border:1px solid white;color:white;padding:13px 22px;border-radius:30px;font-weight:700}
-.bookingbar{position:relative;margin:-45px auto 0;z-index:5;background:white;max-width:1100px;padding:25px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;border-radius:14px;box-shadow:0 15px 40px #0002}
-.bookingbar label{display:block;font-size:11px;color:#78808b;margin-bottom:8px}
-.bookingbar input,.bookingbar select{width:100%;padding:12px;border:1px solid #ddd;border-radius:7px}
-.bookingbar button{border:0;cursor:pointer}
-section{padding:90px 7%}
-.heading{text-align:center;max-width:700px;margin:0 auto 45px}
-.heading span{color:#b1843c;letter-spacing:3px;font-size:12px;font-weight:800}
-.heading h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,48px);color:var(--navy);margin:15px 0}
-.heading p{color:#78808b;line-height:1.8}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;background:var(--cream)}
-.about img{height:440px;object-fit:cover;border-radius:14px;transition:.6s}
-.about img:hover{transform:scale(1.035)}
-.about h2{font:700 42px 'Playfair Display';color:var(--navy);margin:18px 0}
-.about p{line-height:1.9;color:#687384;margin-bottom:20px}
-.rooms{background:white}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.card{border-radius:14px;overflow:hidden;background:white;box-shadow:0 8px 30px #00000012;transition:.4s}
-.card:hover{transform:translateY(-10px);box-shadow:0 18px 40px #0002}
-.card img{height:230px;object-fit:cover;transition:.6s}
-.card:hover img{transform:scale(1.08)}
-.card-body{padding:23px}
-.card h3{color:var(--navy);margin-bottom:10px;font-family:'Playfair Display',serif;font-size:23px}
-.card p{color:#78808b;font-size:14px;line-height:1.7;margin-bottom:18px}
-.price{color:#ad8036;font-weight:800;margin-bottom:15px}
-.darksection{background:var(--navy);color:white}
-.darksection .heading h2{color:white}
-.darksection .heading p{color:#c8d0da}
-.features{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.feature{padding:27px 20px;border:1px solid #ffffff20;border-radius:12px;background:#ffffff09;transition:.3s}
-.feature:hover{background:#ffffff18;transform:translateY(-7px)}
-.icon{font-size:34px;margin-bottom:15px}
-.feature h3{color:var(--gold);margin-bottom:10px}
-.feature p{color:#d1d8e1;font-size:13
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101d35;
+      --navy-light: #1b2d4d;
+      --gold: #c9a45c;
+      --cream: #f8f5ed;
+      --white: #ffffff;
+      --text: #555b65;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input, select {
+      font: inherit;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #eee;
+      padding: 10px 7%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+    }
+
+    header {
+      background: var(--white);
+      min-height: 85px;
+      padding: 12px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 20px rgba(0,0,0,.08);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--navy);
+    }
+
+    .logo {
+      width: 55px;
+      height: 55px;
+      border: 2px solid var(--gold);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 27px;
+      font-weight: bold;
+    }
+
+    .brand h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      line-height: 1;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--gold);
+      font-size: 9px;
+      letter-spacing: 3px;
+      margin-top: 6px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    nav a {
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 500;
+      transition: .3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .nav-book {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 13px 20px;
+    }
+
+    .menu-btn {
+      display: none;
+      border: 0;
+      background: var(--navy);
+      color: white;
+      padding: 10px 14px;
+      font-size: 21px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 690px;
+      display: flex;
+      align-items: center;
+      padding: 90px 8%;
+      color: white;
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(7,17,34,.88), rgba(7,17,34,.48)),
+        url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=85') center/cover;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      animation: appear 1s ease both;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 7vw, 82px);
+      line-height: 1.05;
+      margin-bottom: 25px;
+    }
+
+    .hero p {
+      max-width: 570px;
+      line-height: 1.9;
+      color: #eee;
+      font-size: 15px;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 27px;
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      border: 1px solid var(--gold);
+      transition: .3s;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: transparent;
+      color: white;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: white;
+      color: white;
+      margin-left: 10px;
+    }
+
+    .booking-wrap {
+      padding: 0 7%;
+      margin-top: -45px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .booking-box {
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,.12);
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr) auto;
+      gap: 15px;
+      align-items: end;
+    }
+
+    .field label {
+      display: block;
+      color: var(--navy);
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 9px;
+    }
+
+    .field input, .field select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #ddd;
+      outline: none;
+      color: var(--text);
+      background: white;
+      min-width: 0;
+    }
+
+    section {
+      padding: 100px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 50px;
+    }
+
+    .section-heading span {
+      color: var(--gold);
+      font-size: 11px;
+      letter-spacing: 4px;
+      font-weight: 700;
+    }
+
+    .section-heading h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(37px, 5vw, 53px);
+      color: var(--navy);
+      margin: 12px 0;
+    }
+
+    .section-heading p {
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 65px;
+      align-items: center;
+    }
+
+    .about-image {
+      min-height: 470px;
+      background:
+        url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1000&q=85') center/cover;
+      box-shadow: 20px 20px 0 var(--cream);
+    }
+
+    .about-text span {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 4px;
+      font-weight: 700;
+    }
+
+    .about-text h2 {
+      color: var(--navy);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 52px;
+      line-height: 1.1;
+      margin: 17px 0;
+    }
+
+    .about-text p {
+      font-size: 14px;
+      line-height: 2;
+      margin-bottom: 18px;
+    }
+
+    .features {
+      background: var(--cream);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: white;
+      text-align: center;
+      padding: 35px 20px;
+      transition: .3s;
+      border-bottom: 3px solid transparent;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--gold);
+      box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    }
+
+    .feature-icon {
+      font-size: 35px;
+      margin-bottom: 15px;
+    }
+
+    .feature-card h3 {
+      color: var(--navy);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .rooms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .room-card {
+      background: white;
+      box-shadow: 0 8px 30px rgba(0,0,0,.09);
+      transition: .3s;
+      overflow: hidden;
+    }
+
+    .room-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .room-image {
+      height: 250px;
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .room-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s;
+    }
+
+    .room-card:hover img {
+      transform: scale(1.08);
+    }
+
+    .room-info {
+      padding: 25px;
+    }
+
+    .room-info h3 {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--navy);
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .room-info p {
+      font-size: 12px;
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+
+    .room-price {
+      color: var(--gold);
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .room-price small {
+      font-size: 11px;
+      color: var(--text);
+      font-weight: 400;
+    }
+
+    .room-info .btn {
+      width: 100%;
+      text-align: center;
+    }
+
+    .experience {
+      background:
+        linear-gradient(rgba(9,21,40,.86), rgba(9,21,40,.86)),
+        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85') center/cover fixed;
+      color: white;
+      text-align: center;
+    }
+
+    .experience h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(38px, 6vw, 62px);
+      margin: 15px auto;
+    }
+
+    .experience p {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      line-height: 1.9;
+      font-size: 14px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: 220px 220px;
+      gap: 12px;
+    }
+
+    .gallery-item {
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .gallery-item:first-child {
+      grid-row: span 2;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .5s;
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.1);
+    }
+
+    .contact {
+      background: var(--cream);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .contact-info h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 45px;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      line-height: 2;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .contact-form {
+      background: white;
+      padding: 35px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      outline: none;
+    }
+
+    .contact-form textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    footer {
+      background: #0b1629;
+      color: #ddd;
+      padding: 65px 7% 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 45px;
+      margin-bottom: 45px;
+    }
+
+    footer h3 {
+      color: var(--gold);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    footer p, footer a {
+      display: block;
+      font-size: 12px;
+      line-height: 2.2;
+      color: #bbb;
+    }
+
+    footer a:hover {
+      color: var(--gold);
+    }
+
+    .copyright {
+      border-top: 1px solid #29364b;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 11px;
+      color: #aaa;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media(max-width: 1000px) {
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 10px;
+      }
+
+      .booking-box {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 760px) {
+      header {
+        padding: 12px 5%;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 79px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 7%;
+        box-shadow: 0 10px 20px rgba(0,0,0,.1);
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      nav a {
+        font-size: 13px;
+        padding: 7px 0;
+      }
+
+      .topbar {
+        justify-content: center;
+        text-align: center;
+      }
+
+      .hero {
+        min-height: 600px;
+        padding: 80px 7%;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+
+      .booking-wrap {
+        margin-top: 0;
+        padding: 25px 5%;
+      }
+
+      .booking-box {
+        grid-template-columns: 1fr;
+        padding: 22px;
+      }
+
+      section {
+        padding: 70px 6%;
+      }
+
+      .about,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .about-image {
+        min-height: 330px;
+      }
+
+      .about-text h2 {
+        font-size: 43px;
+      }
+
+      .rooms-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 200px 160px 160px;
+      }
+
+      .gallery-item:first-child {
+        grid-column: span 2;
+        grid-row: auto;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+    }
+
+    @media(max-width: 420px) {
+      .feature-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand h2 {
+        font-size: 21px;
+      }
+
+      .logo {
+        width: 47px;
+        height: 47px;
+      }
+
+      .hero h1 {
+        font-size: 48px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <span>📍 Kaduna, Nigeria</span>
+    <span>✉ reservations@arewagrandhotel.com</span>
+    <span>☎ Contact our reception</span>
+  </div>
+
+  <header>
+    <a href="index.html" class="brand">
+      <div class="logo">AG</div>
+      <div>
+        <h2>AREWA GRAND</h2>
+        <small>HOTEL & SUITES</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+
+    <nav id="navigation">
+      <a href="index.html">HOME</a>
+      <a href="rooms.html">ROOMS</a>
+      <a href="dining.html">DINING</a>
+      <a href="facilities.html">FACILITIES</a>
+      <a href="booking.html">BOOKING</a>
+      <a href="contact.html">CONTACT</a>
+      <a href="login.html">LOGIN</a>
+      <a href="booking.html" class="nav-book">BOOK NOW</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">WELCOME TO AREWA GRAND HOTEL</div>
+        <h1>Luxury Living.<br>Exceptional Comfort.</h1>
+        <p>
+          Discover a beautiful hospitality experience in the heart of Kaduna.
+          Enjoy elegant rooms, excellent dining, modern facilities and
+          exceptional service throughout your stay.
+        </p>
+        <a href="booking.html" class="btn">BOOK YOUR STAY</a>
+        <a href="rooms.html" class="btn btn-outline">EXPLORE OUR ROOMS</a>
+      </div>
+    </div>
+
+    <div class="booking-wrap">
+      <form class="booking-box" id="bookingForm">
+        <div class="field">
+          <label for="checkin">CHECK-IN</label>
+          <input type="date" id="checkin" required>
+        </div>
+
+        <div class="field">
+          <label for="checkout">CHECK-OUT</label>
+          <input type="date" id="checkout" required>
+        </div>
+
+        <div class="field">
+          <label for="guests">GUESTS</label>
+          <select id="guests">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6+ Guests</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="roomtype">ROOM TYPE</label>
+          <select id="roomtype">
+            <option>Deluxe Room</option>
+            <option>Executive Room</option>
+            <option>Presidential Suite</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">CHECK AVAILABILITY</button>
+      </form>
+    </div>
+
+    <section class="about">
+      <div class="about-image" role="img" aria-label="Luxury hotel exterior"></div>
+
+      <div class="about-text">
+        <span>DISCOVER OUR HOTEL</span>
+        <h2>A Refined Stay, Designed Around You</h2>
+        <p>
+          At Arewa Grand Hotel, we believe that every guest deserves more
+          than accommodation. We create memorable experiences through
+          comfort, attention to detail and warm hospitality.
+        </p>
+        <p>
+          Whether you are visiting Kaduna for business, leisure, celebrations
+          or family time, our hotel offers a welcoming place to relax and
+          enjoy your stay.
+        </p>
+        <a href="facilities.html" class="btn">DISCOVER MORE</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="section-heading">
+        <span>OUR FACILITIES</span>
+        <h2>Everything You Need</h2>
+        <p>
+          Enjoy thoughtfully selected facilities and services designed
+          to make every moment of your stay comfortable.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🏊</div>
+          <h3>Swimming Pool</h3>
+          <p>Relax and refresh in a welcoming swimming environment.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🍽️</div>
+          <h3>Fine Dining</h3>
+          <p>Enjoy delicious meals and a memorable dining experience.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💆</div>
+          <h3>Spa & Wellness</h3>
+          <p>Take time to relax, recharge and enjoy personal wellness.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🏋️</div>
+          <h3>Fitness Centre</h3>
+          <p>Keep up with your fitness routine during your stay.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💼</div>
+          <h3>Business Centre</h3>
+          <p>A convenient environment for business and professional needs.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">💍</div>
+          <h3>Events & Weddings</h3>
+          <p>Celebrate important moments in an elegant setting.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🚘</div>
+          <h3>Airport Transfers</h3>
+          <p>Ask our reception about convenient transport arrangements.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">🛎️</div>
+          <h3>24-Hour Reception</h3>
+          <p>Our reception team is available to assist our guests.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <span>ACCOMMODATION</span>
+        <h2>Rooms & Suites</h2>
+        <p>
+          Find the right space for your stay, from comfortable rooms
+          to premium suites.
+        </p>
+      </div>
+
+      <div class="rooms-grid">
+
+        <div class="room-card">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Deluxe hotel room">
+          </div>
+          <div class="room-info">
+            <h3>Deluxe Room</h3>
+            <p>
+              A comfortable and stylish room with a relaxing atmosphere
+              for individual travellers and couples.
+            </p>
+            <div class="room-price">₦65,000 <small>/ night</small></div>
+            <a href="booking.html" class="btn">BOOK THIS ROOM</a>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85" alt="Executive hotel room">
+          </div>
+          <div class="room-info">
+            <h3>Executive Room</h3>
+            <p>
+              More space and enhanced comfort for guests seeking
+              a premium accommodation experience.
+            </p>
+            <div class="room-price">₦95,000 <small>/ night</small></div>
+            <a href="booking.html" class="btn">BOOK THIS ROOM</a>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85" alt="Presidential hotel suite">
+          </div>
+          <div class="room-info">
+            <h3>Presidential Suite</h3>
+            <p>
+              A spacious premium suite designed for guests
+              who appreciate exceptional luxury.
+            </p>
+            <div class="room-price">₦180,000 <small>/ night</small></div>
+            <a href="booking.html" class="btn">BOOK THIS ROOM</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="experience">
+      <div class="eyebrow">THE AREWA GRAND EXPERIENCE</div>
+      <h2>Make Your Stay Memorable</h2>
+      <p>
+        From peaceful relaxation to important business meetings and
+        special celebrations, discover a hospitality experience
+        created with your comfort in mind.
+      </p>
+      <a href="booking.html" class="btn">RESERVE YOUR ROOM</a>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <span>PHOTO GALLERY</span>
+        <h2>Explore Arewa Grand</h2>
+        <p>
+          Take a glimpse at the kind of comfort, elegance and hospitality
+          waiting to welcome you.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Hotel exterior">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=85" alt="Hotel swimming pool">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=85" alt="Restaurant dining">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=700&q=85" alt="Hotel bedroom">
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1564540583246-934409427776?auto=format&fit=crop&w=700&q=85" alt="Hotel lounge">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>We Would Love to Welcome You</h2>
+          <p>
+            Have a question about rooms, reservations, events or our
+            facilities? Contact our team for assistance.
+          </p>
+          <p><strong>Location:</strong> Kaduna, Nigeria</p>
+          <p><strong>Email:</strong> reservations@arewagrandhotel.com</p>
+          <p><strong>Reception:</strong> Contact details to be added</p>
+          <a href="contact.html" class="btn">CONTACT THE HOTEL</a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" placeholder="Your full name" required>
+          <input type="email" id="contactEmail" placeholder="Your email address" required>
+          <input type="text" id="contactSubject" placeholder="Subject" required>
+          <textarea id="contactMessage" placeholder="Write your message..." required></textarea>
+          <button type="submit" class="btn">SEND MESSAGE</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Arewa Grand Hotel</h3>
+        <p>
+          A welcoming hospitality destination in Kaduna, Nigeria.
+          Discover comfort, elegance and memorable experiences.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Rooms & Suites</a>
+        <a href="dining.html">Dining</a>
+        <a href="facilities.html">Facilities</a>
+        <a href="gallery.html">Gallery</a>
+      </div>
+
+      <div>
+        <h3>Guest Services</h3>
+        <a href="booking.html">Reservations</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="login.html">Guest Login</a>
+        <a href="admin-dashboard.html">Administration</a>
+      </div>
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> Arewa Grand Hotel. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation
+    const menuBtn = document.getElementById('menuBtn');
+    const navigation = document.getElementById('navigation');
+
+    menuBtn.addEventListener('click', function () {
+      navigation.classList.toggle('open');
+    });
+
+    navigation.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        navigation.classList.remove('open');
+      });
+    });
+
+    // Set minimum booking dates
+    const today = new Date().toISOString().split('T')[0];
+    const checkin = document.getElementById('checkin');
+    const checkout = document.getElementById('checkout');
+
+    checkin.min = today;
+    checkout.min = today;
+
+    checkin.addEventListener('change', function() {
+      checkout.min = checkin.value;
+
+      if (checkout.value && checkout.value <= checkin.value) {
+        checkout.value = '';
+      }
+    });
+
+    // Booking form demonstration
+    document.getElementById('bookingForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      if (!checkin.value || !checkout.value) {
+        alert('Please select your check-in and check-out dates.');
+        return;
+      }
+
+      if (checkout.value <= checkin.value) {
+        alert('Check-out date must be after check-in date.');
+        return;
+      }
+
+      const room = document.getElementById('roomtype').value;
+      const guests = document.getElementById('guests').value;
+
+      const params = new URLSearchParams({
+        checkin: checkin.value,
+        checkout: checkout.value,
+        room: room,
+        guests: guests
+      });
+
+      window.location.href = 'booking.html?' + params.toString();
+    });
+
+    // Contact form demonstration
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      alert('Thank you for contacting Arewa Grand Hotel. The contact form needs to be connected to a messaging or email service to deliver your message.');
+      this.reset();
+    });
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+        </html>
